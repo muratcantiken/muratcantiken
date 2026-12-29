@@ -5,7 +5,7 @@ Systems-minded software engineer building tested, reproducible software across *
 
 - Location: Ankara, Turkey (Open to Remote SWE & AI Engineering roles)
 - Contact: [muratcantiken@gmail.com](mailto:muratcantiken@gmail.com)
-- LinkedIn: [Murat Can Tiken](https://www.linkedin.com/in/muratcantiken/) *(update URL after customizing your LinkedIn slug)*
+- LinkedIn: [Murat Can Tiken](https://www.linkedin.com/in/muratcantiken/)
 - Languages: Turkish (Native) · English (B2) · Japanese (JLPT N3)
 
 ---
